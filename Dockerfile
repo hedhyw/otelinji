@@ -7,7 +7,7 @@ COPY . .
 
 RUN go build -o /build/otelinji cmd/otelinji/main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app
 COPY --from=builder /build/otelinji /app/otelinji
